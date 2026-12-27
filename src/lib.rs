@@ -51,11 +51,9 @@ pub struct JixelEncoder<'a> {
 }
 
 fn default_config() -> EncodeConfig {
-    EncodeConfig {
-        speed: Speed::Slow,
-        ..EncodeConfig::default()
-    }
-    .with_distance(1.25)
+    EncodeConfig::default()
+        .with_speed(Speed::Slow)
+        .with_distance(1.25)
 }
 
 impl<'a> JixelEncoder<'a> {

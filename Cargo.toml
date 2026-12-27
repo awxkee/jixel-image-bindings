@@ -13,7 +13,6 @@ license = "BSD-3-Clause OR Apache-2.0"
 authors = ["Radzivon Bartoshyk"]
 documentation = "https://docs.rs/jixel-image-bindings"
 categories = ["multimedia::images", "compression", "encoding"]
-homepage = "https://github.com/awxkee/jixel-image-bindings"
 repository = "https://github.com/awxkee/jixel-image-bindings"
 exclude = ["*.jpg", "/assets", "*.png", "*.sh", "/assets/*", "/scripts/*", "/tools/*", "parameters_fit/*", ".github/*"]
 rust-version = "1.94.0"
